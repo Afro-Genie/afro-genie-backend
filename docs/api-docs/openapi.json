@@ -7,7 +7,7 @@
   },
   "servers": [
     {
-      "url": "https://afro-genie-backend-production.up.railway.app/api",
+      "url": "https://afro-genie-backend-production-01127e3c.up.railway.app/api",
       "description": "Staging"
     },
     {
